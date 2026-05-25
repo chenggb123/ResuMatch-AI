@@ -1,0 +1,76 @@
+import { Job } from '@/types';
+
+export const JOBS: Job[] = [
+  {
+    id: '1',
+    title: '高级前端工程师',
+    dept: '技术部',
+    location: '北京',
+    salary: '25k-40k',
+    brief: '负责公司核心产品的前端架构设计与研发，主导微前端平台落地，推动前端工程化建设。',
+    desc: '负责公司核心产品 Web 前端架构设计与开发，带领前端团队推进技术栈升级与工程化建设。参与技术选型与框架搭建，确保产品在高并发场景下保持优秀性能。',
+    tags: ['React', 'TypeScript', '微前端', '3年+'],
+    requirements: ['React', 'TypeScript', '3年+ 前端经验', '微前端架构', 'Webpack/Vite'],
+    bonuses: ['Node.js 全栈能力', '开源项目贡献', '性能优化经验'],
+    dimensions: [
+      { name: '技能匹配度', weight: 40 },
+      { name: '工作经验', weight: 25 },
+      { name: '项目经验', weight: 20 },
+      { name: '学历背景', weight: 5 },
+      { name: '软技能', weight: 10 },
+    ],
+    resumes: { total: 12, analyzed: 8, recommended: 3, pending: 5, rejected: 0 },
+    report: { time: '2026-05-24 17:00', candidates: 10, recommended: 3 },
+    created: '2026-05-21',
+    status: '招聘中',
+    resumeCount: '12份',
+  },
+  {
+    id: '2',
+    title: '资深后端工程师',
+    dept: '技术部',
+    location: '北京',
+    salary: '30k-50k',
+    brief: '负责高并发微服务架构设计与研发，主导核心业务系统重构，保障系统稳定性和可扩展性。',
+    tags: ['Go', '微服务', 'K8s', 'MySQL', 'Redis'],
+    resumes: { total: 15, analyzed: 12, recommended: 4, pending: 6, rejected: 2 },
+    report: { time: '2026-05-24 16:00', candidates: 12, recommended: 4 },
+  },
+  {
+    id: '3',
+    title: '高级产品经理',
+    dept: '产品部',
+    location: '上海',
+    salary: '25k-40k',
+    brief: '负责AI方向产品的规划与落地，深入理解用户需求，制定产品路线图并推动跨团队协作。',
+    tags: ['AI产品', '数据分析', '用户增长', '竞品分析'],
+    resumes: { total: 10, analyzed: 6, recommended: 2, pending: 4, rejected: 0 },
+    report: { time: '2026-05-24 15:00', candidates: 6, recommended: 2 },
+  },
+  {
+    id: '4',
+    title: 'UI/UX 设计师',
+    dept: '设计部',
+    location: '杭州',
+    salary: '20k-35k',
+    brief: '负责产品视觉与交互设计，构建并维护设计系统，提升产品体验一致性与品牌感。',
+    tags: ['Figma', '设计系统', '用户研究', '动效'],
+    resumes: { total: 8, analyzed: 4, recommended: 2, pending: 2, rejected: 0 },
+    report: { time: '2026-05-24 14:00', candidates: 4, recommended: 2 },
+  },
+  {
+    id: '5',
+    title: '测试开发工程师',
+    dept: '质量部',
+    location: '北京',
+    salary: '20k-35k',
+    brief: '负责自动化测试框架搭建与维护，推动CI/CD流程优化，保障产品质量与交付效率。',
+    tags: ['自动化', 'Python', 'CI/CD', '性能测试', 'Selenium'],
+    resumes: { total: 9, analyzed: 8, recommended: 3, pending: 4, rejected: 1 },
+    report: { time: '2026-05-24 13:30', candidates: 8, recommended: 3 },
+  },
+];
+
+export function getJobById(id: string): Job | undefined {
+  return JOBS.find((j) => j.id === id);
+}
